@@ -1,0 +1,127 @@
+body {
+    font-size: 15pt;
+}
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body { color: #333; line-height: 1.6; font-size: 16px; }
+
+/* ===== HEADER ===== */
+.header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #0a3d62;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+/* MENU */
+.nav-menu {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.nav-menu a:hover { background: rgba(255, 255, 255, 0.2); }
+
+/* MENU BUTTON */
+.menu-btn { display: none; font-size: 28px; color: white; cursor: pointer; }
+
+/* MOBILE MENU */
+@media (max-width: 768px) {
+  .menu-btn { display: block; }
+  .nav-menu {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: #0a3d62;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    padding: 20px 0;
+  }
+  .nav-menu a {
+    width: 100%;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    padding: 15px 0;
+  }
+  .nav-menu.active { display: flex; animation: slideDown 0.3s ease; }
+}
+
+@keyframes slideDown { from {opacity:0; transform:translateY(-10px);} to {opacity:1; transform:translateY(0);} }
+
+/* ===== CONTAINER & CARDS ===== */
+.container { max-width: 1100px; margin: auto; padding: 30px 20px; }
+
+.card {
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeUp 0.8s ease;
+}
+
+.card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.15); }
+
+@keyframes fadeUp { from { opacity:0; transform:translateY(25px);} to {opacity:1; transform:translateY(0);} }
+
+ul { padding-left: 20px; } li { margin-bottom: 8px; }
+
+/* ===== FOOTER ===== */
+.footer { text-align: center; padding: 20px; color: white; }
+
+/* ===== PAGE COLORS ===== */
+body.home { background: #e0f7fa; }            
+body.aadhaar { background: #fff3e0; }         
+body.pan { background: #e8f5e9; }             
+body.scholarship { background: #f3e5f5; }     
+body.certificate { background: #fffde7; }     
+body.contact { background: #fce4ec; }         
+
+/* ===== CARD COLORS PER PAGE ===== */
+body.home .card { background: #ffffff; border-left: 5px solid #00bcd4; }
+body.aadhaar .card { background: #ffffff; border-left: 5px solid #ff9800; }
+body.pan .card { background: #ffffff; border-left: 5px solid #4caf50; }
+body.scholarship .card { background: #ffffff; border-left: 5px solid #9c27b0; }
+body.certificate .card { background: #ffffff; border-left: 5px solid #ffeb3b; }
+body.contact .card { background: #ffffff; border-left: 5px solid #e91e63; }
+
+/* HEADINGS COLORS PER PAGE */
+body.home h2, body.home h3 { color: #00796b; }
+body.aadhaar h2, body.aadhaar h3 { color: #f57c00; }
+body.pan h2, body.pan h3 { color: #388e3c; }
+body.scholarship h2, body.scholarship h3 { color: #6a1b9a; }
+body.certificate h2, body.certificate h3 { color: #fbc02d; }
+body.contact h2, body.contact h3 { color: #c2185b; }
