@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Home | Jan Seva Kendra</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<header class="header">
+  <div class="nav-container">
+    <div class="logo">Jan Seva Kendra</div>
+    <div class="menu-btn" id="menuBtn" onclick="toggleMenu()">☰</div>
+    <nav class="nav-menu" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="aadhaar.html">Aadhaar</a>
+      <a href="pan.html">PAN Card</a>
+      <a href="scholarship.html">Scholarship</a>
+      <a href="certificate.html">Certificates</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2>Welcome to Jan Seva Kendra</h2>
+    <p>Government Verified Digital Service Center operated by <strong>Ajay Yadav</strong></p>
+  </section>
+
+  <section class="card">
+    <h3>Our Services</h3>
+    <ul>
+      <li>Aadhaar Card (New / Update)</li>
+      <li>PAN Card (Apply / Correction / Print)</li>
+      <li>Birth & Death Certificate</li>
+      <li>Income, Caste & Domicile Certificate</li>
+      <li>Scholarship Forms</li>
+      <li>Online Form Filling & Printing</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Jan Seva Kendra | Ajay Yadav</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("navMenu");
+  const btn = document.getElementById("menuBtn");
+  menu.classList.toggle("active");
+  btn.textContent = menu.classList.contains("active") ? "✖" : "☰";
+}
+</script>
+
+</body>
+</html>
